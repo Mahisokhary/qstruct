@@ -1,4 +1,4 @@
-#include <test/test.h>
+#include <test.internal.h>
 #include <qstruct/qstruct.h>
 
 static int8_t _int32_comparator(const char *xp, const char *yp) {

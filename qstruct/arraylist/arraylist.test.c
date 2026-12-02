@@ -1,4 +1,4 @@
-#include <test/test.h>
+#include <test.internal.h>
 #include <qstruct/qstruct.h>
 
 bool test_qstruct_arraylist_add_get() {

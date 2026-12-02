@@ -1,4 +1,4 @@
-#include <test/test.h>
+#include <test.internal.h>
 #include <qstruct/qstruct.h>
 #include <xxhash.h>
 #include <string.h>
