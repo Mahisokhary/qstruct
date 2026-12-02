@@ -29,9 +29,9 @@ const char *qstruct_result_string(qstruct_result_t res);
 }
 #endif
 
-#include "arraylist.h"
-#include "linkedlist.h"
-#include "rbtree.h"
-#include "hashmap.h"
+#include "arraylist/arraylist.h"
+#include "linkedlist/linkedlist.h"
+#include "rbtree/rbtree.h"
+#include "hashmap/hashmap.h"
 
 #endif
